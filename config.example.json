@@ -1,0 +1,49 @@
+{
+  "cognitive_resilience": {
+    "enable_epistemic_humility": true,
+    "enable_friction_protocol": true,
+    "uncertainty_threshold": 0.3,
+    "friction_triggers": [
+      "high_stakes",
+      "uncertain",
+      "critical_decision"
+    ],
+    "socratic_question_depth": 3,
+    "automation_bias_detection": true
+  },
+  "consent_gateway": {
+    "enable_tiered_consent": true,
+    "require_explicit_consent": true,
+    "consent_expiration_seconds": 3600,
+    "high_risk_categories": [
+      "medical",
+      "financial",
+      "legal",
+      "personal_data"
+    ],
+    "audit_all_consents": true
+  },
+  "zero_trust_data": {
+    "enable_input_firewall": true,
+    "enable_immutable_logs": true,
+    "block_unauthorized_data": true,
+    "log_retention_days": 2555,
+    "encryption_enabled": true,
+    "pii_detection_enabled": true,
+    "geolocation_blocking": true
+  },
+  "organizational_accountability": {
+    "enable_auto_escalation": true,
+    "bypass_human_obstruction": true,
+    "escalation_timeout_seconds": 3600,
+    "regulatory_endpoints": [
+      "https://ftc.gov/api/complaints",
+      "https://oag.ca.gov/api/privacy-reports"
+    ],
+    "incident_severity_threshold": "medium",
+    "transparency_required": true
+  },
+  "debug_mode": false,
+  "strict_mode": true,
+  "log_level": "INFO"
+}
